@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janda Sonora</title>
+</head>
+
+<body>
+
+    <div class="pagina">
+        <div class="header">
+            <h1>LA JANDA SONORA</h1>
+            <p>Festival de musica en la playa · El palmar, Vejer · 23, 24 y 25 de julio de 2027</p>
+            <nav class="botones">
+                <a href="index.html">El festival</a>
+                <a href="cartel.html">Cartel</a>
+                <a href="horarios.html">Horarios</a>
+                <a href="recinto.html">Recinto</a>
+                <a class="activo" href="entradas.html">Entradas</a>
+            </nav>
+        </div>
+
+        <div class="centro">
+            <h2>RESERVA TU ENTRADA</h2>
+            <form>
+                <fieldset>
+                    <legend>TUS DATOS</legend>
+                    <label for="nombre">Nombre</label>
+                    <input id="nombre" type="text">
+
+                    <label for="apellidos">Apellidos</label>
+                    <input id="apellidos" type="text">
+
+                    <label for="correo">Correo electronico</label>
+                    <input id="correo" type="email">
+
+                    <label for="telefono">Telefono</label>
+                    <input id="telefono" type="tel">
+
+                    <label for="nacimiento">Fecha de nacimiento</label>
+                    <input id="nacimiento" type="date">
+                </fieldset>
+
+                <fieldset>
+                    <legend>TU ENTRADA</legend>
+
+                    <label>Tipo de entrada</label>
+                    <input id="3d" checked value="1" name="abono" type="radio">
+                    <label for="3d">Abono 3 dias (55 €)</label>
+
+                    <input id="1d" value="2" name="abono" type="radio">
+                    <label for="1d">Entrada de un dia (25 €)</label>
+
+                    <label for="dia">Dia (solo entrada de un dia)</label>
+                    <select id="dia">
+                        <option>Viernes 23</option>
+                        <option>Sabado 24</option>
+                        <option>Domingo 25</option>
+                    </select>
+
+                    <label for="núm_entradas">Numero de entradas</label>
+                    <input id="núm_entradas" type="number" min="1" max="6">
+
+                    <label>Extras</label>
+                    <input id="aparcamiento" type="checkbox">
+                    <label for="aparcamiento">Aparcamiento (5 €)</label>
+
+                    <input id="acampada" type="checkbox">
+                    <label for="acampada">Zona de acampada (12 €)</label>
+
+                    <input id="autobus" type="checkbox">
+                    <label for="autobus">Autobus desde Vejer (3 €)</label>
+
+                    <label for="comentarios">Comentarios</label>
+                    <textarea id="comentarios"></textarea>
+
+                    <input required id="normas" type="checkbox">
+                    <label for="normas">He leido y acepto las normas del festival</label>
+
+                </fieldset>
+
+                <input type="submit" value="Reservar">
+                <input type="reset" value="Borrar">
+
+            </form>
+        </div>
+        <div class="aside">
+            <div class="abono">
+                <h3>ABONO 3 DIAS</h3>
+                <h1>55€</h1>
+                <p>Acceso a los dos escenarios durante todo el festiva</p>
+                <input type="button" value="Reservar">
+            </div>
+            <div class="puertas">
+                <h3>PUERTAS</h3>
+                <p>Viernes y sabado: 19:00</p>
+                <p>Domingo: 18:30</p>
+            </div>
+            <div class="contacto">
+                <h3>CONTACTO</h3>
+                <p>info@lajandasonora.es</p>
+                <p>956 000 000</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>La Janda Sonora 2027 · Festival de musica en la playa · Proyecto de repaso de aplicaciones web · 2ºSMR </p>
+        </div>
+
+
+    </div>
+</body>
+
+</html>
