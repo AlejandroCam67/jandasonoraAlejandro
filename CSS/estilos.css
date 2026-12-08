@@ -248,3 +248,90 @@ th {
     color: white;
     font-weight: bold;
 }
+
+.dentro img {
+    display: block;
+    margin: 20px auto 30px auto;
+    border: 4px solid #1d2340;
+}
+
+.reglas h3 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.circulo {
+    list-style-type: circle;
+}
+
+.cuadrado {
+    list-style-type: square;
+}
+
+fieldset {
+    border: 3px solid #1b8a8f;
+    border-radius: 15px;
+    padding: 10px 25px 25px 25px;
+    margin: 0 0 25px 0;
+}
+
+legend {
+    color: #1b8a8f;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+
+.campo, select, textarea {
+    width: 100%;
+    background-color: white;
+    border: 3px solid #c9b48f;
+    border-radius: 8px;
+    padding: 10px;
+    font-family: 'Dosis', sans-serif;
+    font-size: 18px;
+    color: #1d2340;
+}
+
+textarea {
+    height: 110px;
+}
+
+.opcion {
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.opcion label {
+    display: inline;
+    margin-left: 6px;
+}
+
+.reservar, .borrar {
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 30px;
+    margin-right: 12px;
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+}
+
+.reservar {
+    background-color: #ff7849;
+}
+
+.borrar {
+    background-color: #1d2340;
+}
+
+.reservar:hover, .borrar:hover {
+    background-color: #1b8a8f;
+}
