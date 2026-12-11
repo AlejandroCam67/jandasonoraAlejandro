@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Janda Sonora</title>
-    <link rel="stylesheet" href="CSS/estilos.css">
+    <title>Recinto · La Janda Sonora 2027</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dosis:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
     <div class="pagina">
+
         <div class="header">
-            <h1>LA JANDA SONORA</h1>
-            <p>Festival de musica en la playa · El palmar, Vejer · 23, 24 y 25 de julio de 2027</p>
+            <div class="titulo">
+                <h1>LA JANDA SONORA</h1>
+                <p>Festival de música en la playa · El Palmar, Vejer · 23, 24 y 25 de julio de 2027</p>
+            </div>
             <nav class="botones">
                 <a href="index.html">El festival</a>
                 <a href="cartel.html">Cartel</a>
@@ -21,85 +25,87 @@
                 <a href="entradas.html">Entradas</a>
             </nav>
         </div>
+
         <div class="centro">
 
-            <h2>EL RECINTO</h2>
-            <p>Pulsa sobre cada zona del plano para ir a la informacion relacionada</p>
-            <div class="dentro">
-                <img src="img/plano.png" width="640" height="380" usemap="#mapa1" alt="Plano del festival">
+            <div class="contenido">
+                <h2>EL RECINTO</h2>
+                <p>Pulsa sobre cada zona del plano para ir a la información relacionada.</p>
+                <div class="dentro">
+                    <img src="img/plano.png" width="640" height="380" usemap="#mapa1" alt="Plano del festival">
 
-                <map name="mapa1">
+                    <map name="mapa1">
+                        <area shape="rect" coords="45,100,230,200" href="horarios.html" alt="Escenario Mar">
+                        <area shape="rect" coords="400,100,600,200" href="horarios.html" alt="Escenario Duna">
+                        <area shape="circle" coords="310,220,50" href="#normas" alt="Zona gastronómica">
+                        <area shape="poly" coords="230,385,255,310,380,310,420,380" href="entradas.html" alt="Entrada">
+                        <area shape="circle" coords="540,285,30" href="#normas" alt="Información">
+                    </map>
 
-                    <area shape="rect" coords="45,100,230,200" href="horarios.html" alt="Escenario Mar">
-                    <area shape="rect" coords="400,100,600,200" href="horarios.html" alt="Escenario Duna">
-                    <area shape="circle" coords="310,220,50" href="#normas" alt="Zona gastronómica">
-                    <area shape="poly" coords="230, 385, 255, 310, 380, 310, 420, 380" href="entradas.html"
-                        alt="Entradas">
-                    <area shape="circle" coords="540,285,30" href="#normas" alt="Información">
-
-                </map>
-                <div id="normas" class="reglas">
-                    <div class="left">
-                        <h3>QUE LLEVAR</h3>
-                        <ul>Imprescindible
+                    <div id="normas" class="reglas">
+                        <div class="left">
+                            <h3>QUÉ LLEVAR</h3>
                             <ul>
-                                <li>Entrada en el movil o empresa</li>
-                                <li>DNI</li>
-                                <li>Agua (botella de plastico sin tapon)</li>
+                                <li>Imprescindible
+                                    <ul class="circulo">
+                                        <li>Entrada en el móvil o impresa</li>
+                                        <li>DNI</li>
+                                        <li>Agua (botella de plástico sin tapón)</li>
+                                    </ul>
+                                </li>
+                                <li>Recomendado
+                                    <ul class="cuadrado">
+                                        <li>Chaqueta fina para la noche</li>
+                                        <li>Protector solar</li>
+                                        <li>Calzado cómodo para la arena</li>
+                                    </ul>
+                                </li>
                             </ul>
-                        </ul>
+                        </div>
 
-                        <ul>Recomendado
-                            <ul>
-                                <li>Chaqueta fina para la noche</li>
-                                <li>Protecto solar</li>
-                                <li>Calzado comodo para la arena</li>
-                            </ul>
-                        </ul>
-
-                    </div>
-
-
-                    <div class="right">
-
-                        <h3>COMO LLEGAR</h3>
-                        <ol type="1">
-                            <li>Desde Vejer, toma la carretera A/2233 hacia El Palmar.</li>
-                            <li>Sigue las indicaciones del aparcamiento del festival.</li>
-                            <li>Desde el aparcamiento, sale un autobus lanzadera cada 15 minutos</li>
-                        </ol>
-                        <h3>PROHIBIDO</h3>
-                        <ol type="A">
-                            <li>Vidrio y latas</li>
-                            <li>Sombrilla y mesas</li>
-                            <li>Mascotas (Salvo perros de asistencia)</li>
-                        </ol>
+                        <div class="right">
+                            <h3>CÓMO LLEGAR</h3>
+                            <ol type="1">
+                                <li>Desde Vejer, toma la carretera A-2233 hacia El Palmar.</li>
+                                <li>Sigue las indicaciones del aparcamiento del festival.</li>
+                                <li>Desde el aparcamiento, sale un autobús lanzadera cada 15 minutos.</li>
+                            </ol>
+                            <h3>PROHIBIDO</h3>
+                            <ol type="A">
+                                <li>Vidrio y latas</li>
+                                <li>Sombrillas y mesas</li>
+                                <li>Mascotas (salvo perros de asistencia)</li>
+                            </ol>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="aside">
-            <div class="abono">
-                <h3>ABONO 3 DIAS</h3>
-                <h1>55€</h1>
-                <p>Acceso a los dos escenarios durante todo el festiva</p>
-                <input type="button" value="Reservar">
+
+            <div class="aside">
+                <div class="abono">
+                    <h3>ABONO 3 DÍAS</h3>
+                    <h1>55 €</h1>
+                    <p>Acceso a los dos escenarios durante todo el festival.</p>
+                    <input type="button" value="Reservar">
+                </div>
+                <div class="puertas">
+                    <h3>PUERTAS</h3>
+                    <p>Viernes y sábado: 19:00</p>
+                    <p>Domingo: 18:30</p>
+                </div>
+                <div class="contacto">
+                    <h3>CONTACTO</h3>
+                    <p>info@lajandasonora.es</p>
+                    <p>956 000 000</p>
+                </div>
             </div>
-            <div class="puertas">
-                <h3>PUERTAS</h3>
-                <p>Viernes y sabado: 19:00</p>
-                <p>Domingo: 18:30</p>
-            </div>
-            <div class="contacto">
-                <h3>CONTACTO</h3>
-                <p>info@lajandasonora.es</p>
-                <p>956 000 000</p>
-            </div>
+
         </div>
 
         <div class="footer">
-            <p>La Janda Sonora 2027 · Festival de musica en la playa · Proyecto de repaso de aplicacionesweb · 2º SMR </p>
+            <p>La Janda Sonora 2027 · Festival de música en la playa · Proyecto de repaso de Aplicaciones Web · 2º SMR</p>
         </div>
+
     </div>
 </body>
 

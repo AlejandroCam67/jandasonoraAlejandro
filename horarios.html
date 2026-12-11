@@ -1,86 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Janda sonora</title>
-    <link rel="stylesheet" href="CSS/estilos.css">
+    <title>Horarios · La Janda Sonora 2027</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dosis:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
-<div class="pagina">
-    <div class="header">
-            <h1>LA JANDA SONORA</h1>
-            <p>Festival de musica en la playa · El palmar, Vejer · 23, 24 y 25 de julio de 2027</p>
-            <nav class="botones">
-            <a href="index.html">El festival</a>
-            <a href="cartel.html">Cartel</a>
-            <a class="activo" href="horarios.html">Horarios</a>
-            <a href="recinto.html">Recinto</a>
-            <a href="entradas.html">Entradas</a></nav>
-    </div>
 
-    <div class="centro">
-            
-            <h2>HORARIOS</h2>
-            <table border="1">
-                <tr>
-                    <th>DIA</th>
-                    <th>HORA</th>
-                    <th>ESCENARIO MAR</th>
-                    <th>ESCENARIO DUNA</th>
-                </tr>
-                <tr>
-                    <td rowspan="2">Viernes 23</td>
-                    <td>21:00</td>
-                    <td>Marea Alta</td>
-                    <td>Faro Norte</td>
-                </tr>
-                <tr>
-                    <td>23:30</td>
-                    <td colspan="2">Levante Club</td>
-                </tr>
-                <tr>
-                    <td rowspan="2">Sabado 24</td>
-                    <td>21:00</td>
-                    <td>Las salinas</td>
-                    <td>Concurso de bandas</td>
-                </tr>
-                <tr>
-                    <td>23:30</td>
-                    <td>Las salinas (2º Parte)</td>
-                    <td>Concruso de bandas</td>
-                </tr>
-                <tr>
-                    <td rowspan="2">Domingo 25</td>
-                    <td>20:30</td>
-                    <td>Brisa sur</td>
-                    <td>Micro abierto</td>
-                </tr>
-                <tr>
-                    <td>00:00</td>
-                    <td colspan="2">DJ Almadraba · Cierre en los dos escenarios</td>
-                </tr>
-            </table>
-    </div>
-        <div class="aside">
-            <div class="abono">
-                <h3>ABONO 3 DIAS</h3>
-                <h1>55€</h1>
-                <p>Acceso a los dos escenarios durante todo el festiva</p>
-                <input type="button" value="Reservar">
+<body>
+    <div class="pagina">
+
+        <div class="header">
+            <div class="titulo">
+                <h1>LA JANDA SONORA</h1>
+                <p>Festival de música en la playa · El Palmar, Vejer · 23, 24 y 25 de julio de 2027</p>
             </div>
-            <div class="puertas">
-                <h3>PUERTAS</h3>
-                <p>Viernes y sabado: 19:00</p>
-                <p>Domingo: 18:30</p>
-            </div>
-            <div class="contacto">
-                <h3>CONTACTO</h3>
-                <p>info@lajandasonora.es</p>
-                <p>956 000 000</p>
-            </div>
+            <nav class="botones">
+                <a href="index.html">El festival</a>
+                <a href="cartel.html">Cartel</a>
+                <a class="activo" href="horarios.html">Horarios</a>
+                <a href="recinto.html">Recinto</a>
+                <a href="entradas.html">Entradas</a>
+            </nav>
         </div>
-    <div class="footer"><p>La Janda Sonora 2027 · Festival de musica en la playa · Proyecto de repaso de aplicaciones web · 2º SMR </p></div>
-</div>
+
+        <div class="centro">
+
+            <div class="contenido">
+                <h2>HORARIOS</h2>
+                <table>
+                    <tr>
+                        <th>DÍA</th>
+                        <th>HORA</th>
+                        <th>ESCENARIO MAR</th>
+                        <th>ESCENARIO DUNA</th>
+                    </tr>
+                    <tr>
+                        <td class="dia" rowspan="2">Viernes 23</td>
+                        <td>21:00</td>
+                        <td>Marea Alta</td>
+                        <td>Faro Norte</td>
+                    </tr>
+                    <tr>
+                        <td>23:30</td>
+                        <td colspan="2">Levante Club</td>
+                    </tr>
+                    <tr>
+                        <td class="dia" rowspan="2">Sábado 24</td>
+                        <td>21:00</td>
+                        <td>Las Salinas</td>
+                        <td>Concurso de bandas</td>
+                    </tr>
+                    <tr>
+                        <td>23:30</td>
+                        <td>Las Salinas (2ª parte)</td>
+                        <td>Faro Norte</td>
+                    </tr>
+                    <tr>
+                        <td class="dia" rowspan="2">Domingo 25</td>
+                        <td>20:30</td>
+                        <td>Brisa Sur</td>
+                        <td>Micro abierto</td>
+                    </tr>
+                    <tr>
+                        <td>00:00</td>
+                        <td class="cierre" colspan="2">DJ Almadraba · Cierre en los dos escenarios</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="aside">
+                <div class="abono">
+                    <h3>ABONO 3 DÍAS</h3>
+                    <h1>55 €</h1>
+                    <p>Acceso a los dos escenarios durante todo el festival.</p>
+                    <input type="button" value="Reservar">
+                </div>
+                <div class="puertas">
+                    <h3>PUERTAS</h3>
+                    <p>Viernes y sábado: 19:00</p>
+                    <p>Domingo: 18:30</p>
+                </div>
+                <div class="contacto">
+                    <h3>CONTACTO</h3>
+                    <p>info@lajandasonora.es</p>
+                    <p>956 000 000</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <p>La Janda Sonora 2027 · Festival de música en la playa · Proyecto de repaso de Aplicaciones Web · 2º SMR</p>
+        </div>
+
+    </div>
 </body>
+
 </html>
