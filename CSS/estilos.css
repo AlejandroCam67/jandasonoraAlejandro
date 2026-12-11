@@ -191,3 +191,249 @@ h3 {
     margin-bottom: 4px;
 }
 
+.footer {
+    background-color: #1d2340;
+    border-top: 8px solid #1b8a8f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+.imagen {
+    float: right;
+    width: 32%;
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+.imagen img {
+    width: 100%;
+    border: 4px solid #1d2340;
+}
+
+.amarillo {
+    background-color: #ffd27a;
+}
+
+.footer-centro {
+    clear: both;
+    background-color: #f7ead2;
+    border-left: 6px solid #1b8a8f;
+    padding: 15px 25px;
+    font-size: 20px;
+}
+
+.footer-centro p {
+    margin: 0;
+}
+
+blockquote {
+    margin: 8px 0;
+    text-align: right;
+    color: #1b8a8f;
+    font-weight: bold;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.tarjeta {
+    width: 32%;
+    background-color: #f7ead2;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+}
+
+.tarjetaN {
+    border-top: 8px solid #ff7849;
+}
+
+.tarjetaM {
+    border-top: 8px solid #7a3b69;
+}
+
+.tarjeta h3 {
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.tarjeta p {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.trajetasub {
+    color: #1b8a8f;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #1d2340;
+    color: #ffd27a;
+    border: 3px solid #f7ead2;
+    padding: 12px;
+    text-align: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: normal;
+    font-size: 22px;
+}
+
+td {
+    border: 3px solid #f7ead2;
+    padding: 12px;
+    text-align: center;
+}
+
+.dia {
+    background-color: #1b8a8f;
+    color: white;
+    font-weight: bold;
+}
+
+.cierre {
+    background-color: #ff7849;
+    color: white;
+    font-weight: bold;
+}
+
+.dentro img {
+    display: block;
+    margin: 20px auto;
+    border: 4px solid #1d2340;
+}
+
+.reglas {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left {
+    width: 48%;
+}
+
+.right {
+    width: 48%;
+}
+
+.reglas h3 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.circulo {
+    list-style-type: circle;
+}
+
+.cuadrado {
+    list-style-type: square;
+}
+
+fieldset {
+    border: 3px solid #1b8a8f;
+    border-radius: 15px;
+    padding: 10px 25px 25px 25px;
+    margin: 0 0 25px 0;
+}
+
+legend {
+    color: #1b8a8f;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+
+.campo {
+    width: 100%;
+    background-color: white;
+    border: 2px solid #1b8a8f;
+    border-radius: 8px;
+    padding: 10px;
+    font-family: 'Dosis', sans-serif;
+    font-size: 18px;
+    color: #1d2340;
+}
+
+textarea {
+    height: 110px;
+}
+
+.fila {
+    display: flex;
+    justify-content: space-between;
+}
+
+.dos {
+    width: 48%;
+}
+
+.tres {
+    width: 32%;
+}
+
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+.opcion label {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.acciones {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.reservar {
+    background-color: #ff7849;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 30px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+}
+
+.borrar {
+    background-color: #1d2340;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 30px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+}
+
+.reservar:hover {
+    background-color: #1b8a8f;
+}
+
+.borrar:hover {
+    background-color: #1b8a8f;
+}
